@@ -1,0 +1,40 @@
+{
+  "sema_surumu": 1,
+  "veri_surumu": "2026.1",
+  "son_guncelleme": "2026-12-21",
+  "parasal_limitler": [
+    {
+      "donem_kodu": "2025/1",
+      "baslangic": "2025-02-01",
+      "bitis": "2026-01-31",
+      "teblig_no": "2025/1 sayılı Kamu İhale Tebliği (RG: 24.01.2025 / 32792)",
+      "limit_22d_buyuksehir": 800366,
+      "limit_22d_diger": 266618,
+      "limit_21f": 2668214,
+      "kik_payi_alt_limit": 5336645
+    },
+    {
+      "donem_kodu": "2026/1",
+      "baslangic": "2026-02-01",
+      "bitis": "2027-01-31",
+      "teblig_no": "2026/1 sayılı Kamu İhale Tebliği (RG: 22.01.2026 / 33145)",
+      "limit_22d_buyuksehir": 1021827,
+      "limit_22d_diger": 340391,
+      "limit_21f": 3406508,
+      "kik_payi_alt_limit": 6813294
+    }
+  ],
+  "damga_vergisi": [
+    {
+      "donem_kodu": "2026",
+      "baslangic": "2026-01-01",
+      "bitis": "2026-12-31",
+      "teblig_no": "71 Seri No.lu Damga Vergisi Kanunu Genel Tebliği (RG: 31.12.2025 / 33124, 5. Mükerrer)",
+      "sozlesme_orani": 0.00948,
+      "odeme_orani": 0.00948,
+      "ihale_karar_pulu_orani": 0.00569,
+      "azami_ust_sinir": 29115961.10
+    }
+  ],
+  "yapim_varsayilan_kar_orani": 25.0
+}
