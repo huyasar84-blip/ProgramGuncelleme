@@ -1,7 +1,7 @@
 {
   "sema_surumu": 1,
-  "veri_surumu": "2026.1",
-  "son_guncelleme": "2026-12-21",
+  "veri_surumu": "2026.2",
+  "son_guncelleme": "2026-12-22",
   "parasal_limitler": [
     {
       "donem_kodu": "2025/1",
@@ -34,6 +34,22 @@
       "odeme_orani": 0.00948,
       "ihale_karar_pulu_orani": 0.00569,
       "azami_ust_sinir": 29115961.10
+    }
+  ],
+  "kdv_tevkifat_alt_limitleri": [
+    {
+      "donem_kodu": "2025",
+      "baslangic": "2025-01-01",
+      "bitis": "2025-12-31",
+      "alt_limit_kdv_dahil": 9900.0,
+      "teblig_no": "577 Sıra No.lu VUK Genel Tebliği"
+    },
+    {
+      "donem_kodu": "2026",
+      "baslangic": "2026-01-01",
+      "bitis": "2026-12-31",
+      "alt_limit_kdv_dahil": 12000.0,
+      "teblig_no": "588 Sıra No.lu VUK Genel Tebliği (RG: 31.12.2025)"
     }
   ],
   "yapim_varsayilan_kar_orani": 25.0
